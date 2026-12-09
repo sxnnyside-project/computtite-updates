@@ -6,6 +6,56 @@ This project follows [Keep a Changelog](https://keepachangelog.com/en/1.0.0/) an
 
 ---
 
+## [3.10.0-beta.1] — 2026-12-09
+
+This is a beta. Update to it from Settings → Updates by choosing the beta channel.
+
+### Highlights
+
+- **Stronger account security** — Set up two-step verification with one-time recovery codes, and see or sign out your active devices from **Profile**.
+- **Saved report views & trends** — Pick your columns, filter your data, save reusable report views, and explore trends over time in **Statistics** (including in PDF exports).
+- **Plugins that belong to your workspace** — Turning a plugin on or off now applies to the entire cloud workspace, and plugin exports respect your team's permission profiles.
+- **Refreshed Settings, Forge & Administration** — Cleaner, more consistent screens with clearer confirmation prompts before destructive actions.
+
+### New
+
+- **Two-step verification & recovery codes** in **Profile**: protect your account with a second verification step and generate backup recovery codes in case you lose access to your authenticator.
+- **Signed-in devices** in **Profile**: view the devices currently signed in to your account and revoke access from any of them.
+- **Saved report views & custom columns**: choose which columns to show, filter results, save your setup for later, and export from a single menu across Inventory, Assignments, Departments, Employees, Licenses, and Maintenance reports.
+- **Trends in Statistics**: view trends over time on the Statistics page and in a new trends page inside exported PDF reports.
+- **Cloud activity log & Audit toolbar**: cloud workspaces now record a shared activity log, with a new toolbar in the Audit timeline and an attention list in the summary.
+- **Employee improvements**: import employees from a file, deactivate employees without losing their history, and assign assets directly from the employee panel.
+- **Move a cloud workspace to local**: a new option in **Settings → Danger Zone** lets you detach a cloud workspace and keep using it locally on your computer.
+- **Clearer sign-up & password check**: see password requirements as a live checklist while typing, reveal your password when needed, enter verification codes more easily, and review legal consent on sign-up.
+
+### Improved
+
+- **Workspace-wide plugins**: in cloud workspaces, anyone allowed to edit workspace settings can turn plugins on or off for the whole team; local workspaces keep their own list per workspace. If a change isn't allowed, the app keeps the previous state and tells you why.
+- **Rebuilt Settings & Administration**: Workspace, Members, Integrations, Support, Storage, Updates, Danger Zone, Profiles, Visibility, and Invitations have been rebuilt for a cleaner, more consistent layout. Destructive actions now ask you to type the resource name to confirm.
+- **Smoother workspace creation (Forge)**: shows progress step by step while creating a workspace and cleans up automatically if something fails midway, instead of leaving a half-created workspace behind.
+- **Plugin Store**: redesigned plugin cards, clearer error notifications, better keyboard navigation in the details drawer, and report templates listed in each plugin's details.
+- **Updated built-in plugins**:
+  - **QR & Barcode Generators** now share a cleaner dialog that closes with `Esc` or clicking outside, and show a clear message if copying fails.
+  - **Custom Export Templates** now show badges, presets, and sample rows in your language.
+  - **Custom Layouts** now show translated descriptions for each layout.
+- **Better feedback & security**: opening a missing asset shows a clear "not found" screen, plugin action messages clear themselves instead of lingering, and session credentials are stored more securely on your device.
+
+### Fixed
+
+- **Custom Export Templates now stay saved** after restarting the app, and editing or deleting a template updates the report picker right away.
+- **Deactivating a plugin** now cleanly removes its templates and actions, and plugins can be turned off and back on without getting stuck.
+- **Plugin exports respect permissions**: members whose profile does not allow exporting can no longer export through a plugin and see a clear message instead.
+- **Statistics PDF Export** no longer saves an empty PDF when export isn't available, and uses clean, localized filenames.
+- **Copy to Clipboard** now shows a clear message when copying fails instead of failing silently.
+- **Beta version ordering**: beta versions such as `beta.10` now sort properly after `beta.2`.
+
+### Heads-up
+
+- **Custom Export Templates** requires Computtite `3.10.0-beta.1` or newer to keep your saved templates between sessions.
+- **Plugin storage** is saved on your device and capped at 256 KB per plugin.
+
+---
+
 ## [3.9.1-beta.1] — 2026-11-03
 
 This is a beta. Update to it from Settings → Updates by choosing the beta channel.
@@ -409,6 +459,7 @@ Previous versions of Computtite were built on Electron. Version 3.0.0 was a comp
 ---
 
 [Unreleased]: https://github.com/SxnnysideProject/computtite-updates/compare/v3.7.0...HEAD
+[3.10.0-beta.1]: https://github.com/SxnnysideProject/computtite-updates/releases/tag/v3.10.0-beta.1
 [3.9.0]: https://github.com/SxnnysideProject/computtite-updates/releases/tag/v3.9.0
 [3.8.0]: https://github.com/SxnnysideProject/computtite-updates/releases/tag/v3.8.0
 [3.7.0]: https://github.com/SxnnysideProject/computtite-updates/releases/tag/v3.7.0

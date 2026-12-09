@@ -1,6 +1,6 @@
 # Computtite
 
-![Version](https://img.shields.io/badge/version-3.9.0-blue)
+![Version](https://img.shields.io/badge/version-3.10.0--beta.1-blue)
 ![License](https://img.shields.io/badge/License-SPL-red)
 ![Platform](https://img.shields.io/badge/platform-macOS%20%7C%20Windows%20%7C%20Linux-lightgrey)
 
