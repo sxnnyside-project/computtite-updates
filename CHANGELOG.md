@@ -6,6 +6,28 @@ This project follows [Keep a Changelog](https://keepachangelog.com/en/1.0.0/) an
 
 ---
 
+## [3.10.0] — 2026-12-23
+
+The stable version of 3.10. It brings everything from [3.10.0-beta.1](#3100-beta1--2026-12-09) below, plus Excel import and a notification center.
+
+### New
+
+- **Import from Excel**: load an `.xlsx` workbook into an asset type, match each column to a field, and review what will be added, and what is left out and why, before anything is saved. Up to 5,000 rows per sheet.
+- **Undo an import**: take back the last import of an asset type. It asks you to type the type's name first, and deletes those assets for good.
+- **Notification center**: the bell in the sidebar gathers changes made by others, expiring licenses and overdue maintenance. Choose which events, asset types and departments you follow, and turn on system notifications (shown while the app is open).
+
+### Improved
+
+- The sidebar stays in place while you move between pages.
+- Large changes reach the cloud faster.
+
+### Fixed
+
+- Lists could stop loading until you restarted the app, after a backup was checked or restored.
+- Side panels jumped to the middle of the window while opening.
+
+---
+
 ## [3.10.0-beta.1] — 2026-12-09
 
 This is a beta. Update to it from Settings → Updates by choosing the beta channel.

@@ -1,6 +1,6 @@
 # Computtite
 
-![Version](https://img.shields.io/badge/version-3.10.0--beta.1-blue)
+![Version](https://img.shields.io/badge/version-3.10.0-blue)
 ![License](https://img.shields.io/badge/License-SPL-red)
 ![Platform](https://img.shields.io/badge/platform-macOS%20%7C%20Windows%20%7C%20Linux-lightgrey)
 
@@ -53,6 +53,7 @@ Most IT Asset Management (ITAM) tools force you into an uncomfortable choice: pa
 - **Custom Asset Types:** Build custom schemas for laptops, servers, monitors, software licenses, company vehicles, and peripherals.
 - **Rich Data Fields:** Text, numbers, custom select dropdowns, currency, serial numbers, warranty dates, and document attachments.
 - **Relational History:** Full audit logs tracing every assignment, return, repair, and status change over time.
+- **Excel Import:** Load an `.xlsx` workbook, match each column to a field, review the result before saving, and undo the last import if needed.
 
 ### 🧩 First-Party Plugin Ecosystem
 - **Plugin Store:** Enable modular capabilities with granular permission checks.
@@ -69,6 +70,10 @@ Most IT Asset Management (ITAM) tools force you into an uncomfortable choice: pa
 - **Multi-Workspace Architecture:** Create separate, isolated environments for distinct clients, projects, or branches.
 - **Role-Based Security:** Owner, Administrator, Member, and Viewer roles.
 - **Custom Permission Profiles & Asset Visibility:** Restrict sensitive assets (e.g. executive hardware, master server keys) to specific individuals or teams.
+
+### 🔔 Notification Center
+- **One place to look:** Changes made by your team, expiring licenses, and overdue maintenance, with system notifications while the app is open.
+- **You choose:** Follow only the events, asset types, and departments that matter to you.
 
 ### 🔄 Integrations & Export Engine
 - **Cloud & Native Integrations:** Push reports directly to **Google Sheets** or **Notion Databases** via secure OAuth.
